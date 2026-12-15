@@ -22,7 +22,7 @@ init(autoreset=True)
 username = getpass.getuser()
 
 OWNER = "6gpe"
-DISCORD = "https://discord.gg/QeYSkE9MD"
+DISCORD = "https://discord.gg/Pkjg4kCzZz"
 TITLE = "6GPE Multi-Tool"
 
 def loading_spinner():
