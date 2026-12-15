@@ -1,7 +1,7 @@
 # 6GPE Multi-Tool
 
 Owner: **6gpe**  
-Discord: https://discord.gg/QeYSkE9MD
+Discord: https://discord.gg/Pkjg4kCzZz
 
 ## Run
 
