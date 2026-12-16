@@ -1,4 +1,7 @@
-Whoami: @6gpe on discord
-discord.gg/QeYSkE9MD for updates 
-if u need an tuto here is an link
-https://gofile.io/d/ikOInwc7
+⚡ WHOAMI // @6gpe
+💻 Status: Online & building
+🔍 Focus: Tech, tools & experimentation
+🛠️ Setup: Custom workflows & scripts
+📂 Guides: Step-by-step tutorials
+🔗 Need a tuto? Grab it here: https://gofile.io/d/ikOInwc7
+💬 Discord: https://discord.com/invite/QeYSkE9MD
