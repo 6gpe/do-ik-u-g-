@@ -1,0 +1,2 @@
+# Discord webhooks — one per line, below this line
+# example: https://discord.com/api/webhooks/1234567890/abcdefghij

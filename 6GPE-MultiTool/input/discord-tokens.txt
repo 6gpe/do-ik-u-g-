@@ -1,0 +1,2 @@
+# Discord tokens — one per line, below this line
+# example: MTAx....xxxxxxxx.xxxxxx.xxxxxxxxxxxxxxxxxxxxxxxxxxx
